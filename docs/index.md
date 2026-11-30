@@ -11,6 +11,7 @@ Avvisi, file Excel e dati per le esercitazioni sono sull'[Aula Virtuale del cors
 | Lezione | Data | Argomento | Slide |
 |:-:|---|---|---|
 | 8 | mar 24/11/2026 | Oltre la retta: logaritmo e analisi dei residui | [Apri le slide](settimana_08/slides/index.html) (23) |
+| 9 | mar 01/12/2026 | Controllo statistico di processo | [Apri le slide](settimana_09/slides/index.html) (41) |
 
 <!-- lezioni:fine -->
 

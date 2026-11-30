@@ -83,7 +83,7 @@ INIZIO, FINE = "<!-- lezioni:inizio -->", "<!-- lezioni:fine -->"
 # Lezioni i cui mazzi non compaiono nell'elenco della home page (non scritte nel sito né
 # in commenti HTML, che resterebbero nel sorgente della pagina). Per mostrarne una: toglierla da qui
 # e lanciare `uv run scripts/pptx_to_deck.py --solo-home`.
-NASCOSTE = {6, 7, 9, 10}
+NASCOSTE = {6, 7, 10}
 
 
 def sha256(path: Path) -> str:
