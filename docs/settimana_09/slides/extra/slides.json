@@ -1,0 +1,9 @@
+{
+  "insert": [
+    {
+      "after": 10,
+      "html": "sondaggio-serie.html",
+      "css": ["sondaggi.css"]
+    }
+  ]
+}
