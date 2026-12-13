@@ -1,7 +1,7 @@
 {
   "lezione": 10,
   "pptx": "L10_slide.pptx",
-  "sha256": "1d39701f865b4b611b17c085a5a65d3d582193fcb8ad32f60211d5375c7e8f97",
+  "sha256": "0f714cb299d2a83d7a215189f220640cf985f4107979f78089d7c409b0769e38",
   "pdf_sha256": null,
   "motore": "LibreOffice",
   "formato": 3,
@@ -9,30 +9,43 @@
   "titolo": "Lezione 10 · Medie di medie e teorema del limite centrale",
   "argomento": "Medie di medie e teorema del limite centrale",
   "data": "2026-12-15",
-  "slide": 22,
+  "slide": 35,
   "immagini": [
     "01-cfaecb0d99.webp",
     "02-af341dc3fa.webp",
     "03-c06cd0b747.webp",
-    "04-a61520eb16.webp",
-    "05-ecb368c946.webp",
-    "06-40e74d711c.webp",
-    "07-23f63a9216.webp",
-    "08-5e49c24a14.webp",
-    "09-ab7c81626f.webp",
-    "10-03dcc5df4e.webp",
-    "11-65403bc331.webp",
-    "12-abc7349fec.webp",
-    "13-8aab54e90c.webp",
-    "14-a00366578d.webp",
-    "15-86f7641066.webp",
-    "16-d08f76b46b.webp",
-    "17-40071337dd.webp",
-    "18-7db149e5fb.webp",
-    "19-c997f7d341.webp",
-    "20-58d65a562a.webp",
-    "21-dda23d5753.webp",
-    "22-b262484159.webp"
+    "04-4d2feadedf.webp",
+    "05-cd08dec791.webp",
+    "06-dfc3f3878d.webp",
+    "07-c18d773166.webp",
+    "08-4be7e96cdf.webp",
+    "09-e8b9d7bfe1.webp",
+    "10-21d783d936.webp",
+    "11-c465b06d34.webp",
+    "12-ddcf6a1532.webp",
+    "13-fdd7aa8df2.webp",
+    "14-b3bb1bd3c4.webp",
+    "15-10b8423dbd.webp",
+    "16-96cf07fc69.webp",
+    "17-f5048ab499.webp",
+    "18-91e38002bf.webp",
+    "19-f307deafb6.webp",
+    "20-1d9ed17556.webp",
+    "21-afeb51bcc6.webp",
+    "22-303e23135c.webp",
+    "23-485ba95a69.webp",
+    "24-248721e2f3.webp",
+    "25-fbc6b453ea.webp",
+    "26-702b3519c3.webp",
+    "27-1975e0abd7.webp",
+    "28-34db2b33a9.webp",
+    "29-2830ee0e7f.webp",
+    "30-d94b07c92f.webp",
+    "31-a3e209453a.webp",
+    "32-6540c56808.webp",
+    "33-6037fa3578.webp",
+    "34-d53c1fade0.webp",
+    "35-a6e538c24f.webp"
   ],
   "link": {
     "1": [
@@ -83,13 +96,13 @@
         "h": 23.3
       }
     ],
-    "15": [
+    "16": [
       {
         "href": "https://www.mathsisfun.com/data/quincunx.html",
-        "x": 293.0,
-        "y": 631.6,
-        "w": 527.2,
-        "h": 23.3
+        "x": 359.8,
+        "y": 633.5,
+        "w": 675.9,
+        "h": 29.9
       }
     ]
   }
